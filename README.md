@@ -14,7 +14,7 @@ Flutter developer: built the mobile app client (UI, Bloc/Cubit state management,
 - Organizations section: follow event organizers
 
 ## Tech stack
-Flutter, Dart, REST API
+Flutter, Dart, REST API, Bloc/Cubit, Dio, get_it, geolocator
 
 ## Screenshots
 <img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/d6087508-0890-4662-86a0-6f02787cba3d" />
@@ -27,6 +27,6 @@ Flutter, Dart, REST API
 
 ## Run locally
 git clone https://github.com/ESRAA911/Eventk.git
-cd Eventk
+cd Eventk/src
 flutter pub get
 flutter run
